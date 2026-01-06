@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Edit Post</title>
+</head>
+
+<body>
+
+    <form method="POST" action="/posts/<%= post.id%>?_method=PATCH">
+        <h1>Edit your post </h1><br> <br>
+        <h2>Post id :
+            <%= post.id %>
+        </h2><br> <br>
+        <h2>Post username :
+            <%= post.username %>
+        </h2><br> <br>
+
+        <textarea name="content">
+                    <%= post.content %>
+                    </textarea>
+
+        <button>submit</button>
+
+    </form>
+
+
+</body>
+
+</html>
